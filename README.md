@@ -30,13 +30,6 @@ cp .env.example .env
 # Get a free key at https://aistudio.google.com/app/apikey
 ```
 
-## Build for Production
-
-```bash
-npm run build
-npm run preview
-```
-
 ## Project Structure
 
 ```
